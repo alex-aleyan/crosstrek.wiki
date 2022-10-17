@@ -1,4 +1,4 @@
 ### Parts:
 - PCV Valve: 11810AA131
-- Spark Plugs: SILZKAR7B11
+- Spark Plugs: SILZKAR7B11 (NGK Laser Iridium Spark Plug 93482)
 - CVTF-II CVT: SOA427V1660
